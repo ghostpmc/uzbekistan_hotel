@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Панель управления отелем Uzbekistan Hotel">
+    <title>Админ-панель - Uzbekistan Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="admin-body">
+    <!-- Экран авторизации -->
+    <div id="admin-login-screen" class="login-screen">
+        <div class="login-card">
+            <div class="logo" style="margin-bottom: 30px; text-align: center; font-size: 2rem;">Uzbekistan Hotel</div>
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-password">Пароль от админ-панели</label>
+                    <input type="password" id="admin-password" required placeholder="Введите пароль">
+                </div>
+                <div id="login-error" class="login-error" style="display: none; color: #f44336; margin-bottom: 15px; font-size: 0.9rem; text-align: center;">Неверный пароль!</div>
+                <button type="submit" class="btn primary-btn w-100">Войти</button>
+            </form>
+            <div style="text-align: center; margin-top: 25px;">
+                <a href="index.html" style="color: var(--text-color); text-decoration: none; opacity: 0.7; font-size: 0.9rem;"><i class="fas fa-arrow-left"></i> На главную</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="admin-layout" id="admin-main-content" style="display: none; flex-direction: column;">
+        <nav class="navbar" style="position: relative; margin-top: 20px; top: 0; left: auto; transform: none; width: calc(100% - 40px); margin-left: auto; margin-right: auto; margin-bottom: 30px;">
+            <div class="logo">Uzbekistan | Admin</div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-globe"></i> На сайт</a></li>
+            </ul>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему"><i class="fas fa-moon"></i></button>
+            </div>
+        </nav>
+
+        <main class="admin-content" style="max-width: 1200px; margin: 0 auto; padding: 20px; width: 100%;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
+                <h2>Управление бронированиями</h2>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Всего броней</h3>
+                    <p id="total-bookings">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Свободно номеров</h3>
+                    <p id="available-rooms">256</p>
+                </div>
+            </div>
+
+            <div class="recent-bookings">
+                <h3>Недавние бронирования</h3>
+                <div class="table-responsive">
+                    <table class="bookings-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Имя гостя</th>
+                                <th>Email</th>
+                                <th>Номер</th>
+                                <th>Заезд</th>
+                                <th>Выезд</th>
+                                <th>Статус</th>
+                                <th>Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="bookings-tbody">
+                            <!-- Данные загружаются через JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="vip-purchases" style="margin-top: 50px;">
+                <h3>История VIP Покупок</h3>
+                <div class="table-responsive">
+                    <table class="bookings-table">
+                        <thead>
+                            <tr>
+                                <th>ID Покупки</th>
+                                <th>Клиент</th>
+                                <th>Тариф</th>
+                                <th>Цена</th>
+                                <th>Дата</th>
+                                <th>Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="vip-tbody">
+                            <!-- Данные загружаются через JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/admin.js"></script>
+</body>
+</html>

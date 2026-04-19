@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Uzbekistan Hotel - Роскошный отдых в центре города. Забронируйте премиальные номера онлайн.">
+    <title>Uzbekistan Hotel | Главная</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Uzbekistan</div>
+        <ul class="nav-links">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#amenities">Удобства</a></li>
+            <li><a href="#rooms">Номера</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+        </ul>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему"><i class="fas fa-moon"></i></button>
+            <div id="auth-container">
+                <button id="nav-login-btn" class="btn primary-btn" style="padding: 8px 20px; font-size: 0.9rem; margin-left: 10px;">Войти</button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Откройте для себя роскошь</h1>
+                <p>Незабываемый отдых в самом сердце города</p>
+                <a href="#rooms" class="btn primary-btn">Забронировать сейчас</a>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="floating-wrapper">
+                    <img src="hero-bg.jpg" alt="Отель Узбекистан" class="hero-clear-img">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="amenities" class="amenities-section">
+        <div class="container">
+            <h2>Наши удобства</h2>
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <i class="fas fa-swimming-pool"></i>
+                    <h3>Бассейн</h3>
+                    <p>Открытый бассейн с подогревом</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Ресторан</h3>
+                    <p>Изысканная кухня от шеф-повара</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fas fa-spa"></i>
+                    <h3>Спа-салон</h3>
+                    <p>Расслабляющие процедуры и массаж</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Wi-Fi</h3>
+                    <p>Высокоскоростной интернет на всей территории</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fas fa-concierge-bell"></i>
+                    <h3>Шведский стол</h3>
+                    <p>Ежедневный завтрак с богатым выбором блюд</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fas fa-parking"></i>
+                    <h3>Бесплатная парковка</h3>
+                    <p>Охраняемый крытый паркинг для гостей отеля</p>
+                </div>
+                <div class="amenity-card">
+                    <i class="fas fa-film"></i>
+                    <h3>4K Кинотеатр</h3>
+                    <p>Частный кинозал с премиальным звуком и экраном</p>
+                </div>
+                <div class="amenity-card vip-buy-card" style="border: 2px solid var(--primary-color); background: rgba(212, 175, 55, 0.05); display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <i class="fas fa-crown" style="color: var(--primary-color);"></i>
+                        <h3>VIP Статус</h3>
+                        <p>Скидка 10% на все номера, поздний выезд и комплимент от шеф-повара.</p>
+                        <div style="font-size: 1.2rem; font-weight: bold; color: var(--text-color); margin: 15px 0;">$50 / мес</div>
+                    </div>
+                    <button class="btn primary-btn w-100" onclick="window.location.href='vip.html'">Оформить VIP</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms" class="rooms-section">
+        <div class="container">
+            <h2>Наши номера</h2>
+            <div class="rooms-grid" id="rooms-container">
+                <!-- Сюда раньше добавлялись карточки номеров через JS, теперь они в HTML -->
+                <div class="room-card">
+                    <div style="overflow: hidden; border-radius: 16px 16px 0 0;">
+                        <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80" alt="Эконом с одной кроватью" class="room-img" loading="lazy">
+                    </div>
+                    <div class="room-info">
+                        <h3>Эконом с одной кроватью</h3>
+                        <p>Компактный и функциональный номер для одиночных путешественников.</p>
+                        <div class="room-price">$100 / ночь</div>
+                        <button class="btn primary-btn w-100 book-btn" data-name="Эконом с одной кроватью">Забронировать</button>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div style="overflow: hidden; border-radius: 16px 16px 0 0;">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" alt="Классический номер" class="room-img" loading="lazy">
+                    </div>
+                    <div class="room-info">
+                        <h3>Классический номер</h3>
+                        <p>Светлый и уютный номер с современным дизайном, идеально подходящий для краткосрочных поездок.</p>
+                        <div class="room-price">$150 / ночь</div>
+                        <button class="btn primary-btn w-100 book-btn" data-name="Классический номер">Забронировать</button>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div style="overflow: hidden; border-radius: 16px 16px 0 0;">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Бизнес-класс" class="room-img" loading="lazy">
+                    </div>
+                    <div class="room-info">
+                        <h3>Бизнес-класс</h3>
+                        <p>Продуманное рабочее пространство и высокоскоростной интернет для деловых людей.</p>
+                        <div class="room-price">$200 / ночь</div>
+                        <button class="btn primary-btn w-100 book-btn" data-name="Бизнес-класс">Забронировать</button>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div style="overflow: hidden; border-radius: 16px 16px 0 0;">
+                        <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=800&q=80" alt="Семейный номер" class="room-img" loading="lazy">
+                    </div>
+                    <div class="room-info">
+                        <h3>Семейный номер</h3>
+                        <p>Просторный номер с дополнительными кроватями, где комфортно разместится вся семья.</p>
+                        <div class="room-price">$250 / ночь</div>
+                        <button class="btn primary-btn w-100 book-btn" data-name="Семейный номер">Забронировать</button>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div style="overflow: hidden; border-radius: 16px 16px 0 0;">
+                        <img src="https://hoff.ru/upload/medialibrary/3b7/fszacbrsad0xj1y513u65y8cjbzip7w6.jpg" alt="Апартаменты-студия" class="room-img" loading="lazy">
+                    </div>
+                    <div class="room-info">
+                        <h3>Апартаменты-студия</h3>
+                        <p>Номер с мини-кухней и зоной отдыха для длительного и независимого проживания.</p>
+                        <div class="room-price">$300 / ночь</div>
+                        <button class="btn primary-btn w-100 book-btn" data-name="Апартаменты-студия">Забронировать</button>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div style="overflow: hidden; border-radius: 16px 16px 0 0;">
+                        <img src="https://api.interior.ru/images/jk/penthouse-starck/Penthouse_Suite_04.jpg" alt="Люкс с видом" class="room-img" loading="lazy">
+                    </div>
+                    <div class="room-info">
+                        <h3>Люкс с видом</h3>
+                        <p>Просторный номер с зоной для отдыха и потрясающим панорамным видом на городские пейзажи.</p>
+                        <div class="room-price">$350 / ночь</div>
+                        <button class="btn primary-btn w-100 book-btn" data-name="Люкс с видом">Забронировать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <h2>Отзывы гостей</h2>
+            <div class="reviews-grid" id="reviews-container">
+                <!-- Базовые отзывы теперь в HTML, новые добавляются через JS -->
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Прекрасный отель! Обслуживание на высшем уровне, номера чистые и уютные."</p>
+                    <h4 class="review-author">- Алексей Иванов</h4>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Очень понравился спа-салон и ресторан. Обязательно вернемся!"</p>
+                    <h4 class="review-author">- Мария Смирнова</h4>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"Отличное расположение и приветливый персонал. Рекомендую."</p>
+                    <h4 class="review-author">- Игорь Николаев</h4>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button id="add-review-btn" class="btn primary-btn">Оставить отзыв</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно авторизации -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content" style="max-width: 400px;">
+            <span class="close-login-btn close-btn" aria-label="Закрыть">&times;</span>
+            <h2>Вход в аккаунт</h2>
+            <form id="user-login-form">
+                <div class="form-group">
+                    <label for="login-username">Логин</label>
+                    <input type="text" id="login-username" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Пароль</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <div id="user-login-error" class="login-error" style="display: none; color: #f44336; margin-bottom: 15px; font-size: 0.9rem;">Неверный логин или пароль</div>
+                <button type="submit" class="btn primary-btn w-100">Войти</button>
+                <div class="auth-switch">
+                    Нет аккаунта? <a href="#" id="show-register-btn">Зарегистрироваться</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно регистрации -->
+    <div id="register-modal" class="modal">
+        <div class="modal-content" style="max-width: 400px;">
+            <span class="close-register-btn close-btn" aria-label="Закрыть">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="user-register-form">
+                <div class="form-group">
+                    <label for="reg-name">Ваше имя</label>
+                    <input type="text" id="reg-name" placeholder="Иван Иванов" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-username">Придумайте логин</label>
+                    <input type="text" id="reg-username" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Придумайте пароль</label>
+                    <input type="password" id="reg-password" required>
+                </div>
+                <button type="submit" class="btn primary-btn w-100">Создать аккаунт</button>
+                <div class="auth-switch">
+                    Уже есть аккаунт? <a href="#" id="show-login-btn">Войти</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно бронирования -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" aria-label="Закрыть">&times;</span>
+            <h2>Бронирование номера</h2>
+            <form id="booking-form">
+                <input type="hidden" id="room-id">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="check-in">Дата заезда</label>
+                    <input type="date" id="check-in" required>
+                </div>
+                <div class="form-group">
+                    <label for="check-out">Дата выезда</label>
+                    <input type="date" id="check-out" required>
+                </div>
+                <button type="submit" class="btn primary-btn w-100">Подтвердить бронь</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно отзыва -->
+    <div id="review-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-review-btn close-btn" aria-label="Закрыть">&times;</span>
+            <h2>Оставить отзыв</h2>
+            <form id="review-form">
+                <div class="form-group">
+                    <label for="review-name">Ваше имя</label>
+                    <input type="text" id="review-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="review-text">Ваш отзыв</label>
+                    <textarea id="review-text" rows="4" style="width: 100%; padding: 14px; border: 1px solid var(--border-color); border-radius: 8px; background: var(--card-bg); color: var(--text-color); font-family: inherit; font-size: 1rem; resize: vertical;" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="review-rating">Оценка (1-5)</label>
+                    <input type="number" id="review-rating" min="1" max="5" value="5" required>
+                </div>
+                <button type="submit" class="btn primary-btn w-100">Отправить отзыв</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Uzbekistan Hotel</h3>
+                    <p>Почувствуйте настоящую роскошь и комфорт в самом сердце города. Ваш идеальный отдых начинается здесь.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакты</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Ташкент, ул. Махтумкули, 45</li>
+                        <li><i class="fas fa-phone"></i> +998943725979</li>
+                        <li><i class="fas fa-envelope"></i> info@grandluxe.ru</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#rooms">Номера</a></li>
+                        <li><a href="#reviews">Отзывы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Соцсети</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#" aria-label="Linkedin"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Uzbekistan Hotel. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

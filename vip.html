@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VIP Статус в Uzbekistan Hotel - Эксклюзивные привилегии и премиальный сервис.">
+    <title>VIP Привилегии | Uzbekistan Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Uzbekistan | VIP</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Главная</a></li>
+        </ul>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему"><i class="fas fa-moon"></i></button>
+            <div id="auth-container">
+                <button id="nav-login-btn" class="btn primary-btn" style="padding: 8px 20px; font-size: 0.9rem; margin-left: 10px;">Войти</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="vip-hero">
+        <div class="container" style="animation: fadeInUp 0.8s ease;">
+            <i class="fas fa-crown" style="font-size: 4rem; color: var(--primary-color); margin-bottom: 20px; display: block;"></i>
+            <h1>VIP Статус</h1>
+            <p>Станьте частью нашего закрытого клуба и откройте доступ к эксклюзивным привилегиям, доступным только избранным гостям Uzbekistan Hotel.</p>
+        </div>
+    </header>
+
+    <section class="vip-benefits">
+        <div class="container">
+            <h2 class="text-center" style="margin-bottom: 50px;">Ваши привилегии</h2>
+            <div class="vip-benefits-grid">
+                <div class="vip-benefit-card">
+                    <i class="fas fa-percentage"></i>
+                    <h3>Скидка 15%</h3>
+                    <p>Постоянная скидка на бронирование любых номеров, включая Люкс и Апартаменты.</p>
+                </div>
+                <div class="vip-benefit-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Удобное время</h3>
+                    <p>Ранний заезд с 08:00 и поздний выезд до 18:00 без дополнительной платы.</p>
+                </div>
+                <div class="vip-benefit-card">
+                    <i class="fas fa-spa"></i>
+                    <h3>Безлимитный SPA</h3>
+                    <p>Бесплатный доступ ко всем зонам SPA-центра, бассейну и тренажерному залу.</p>
+                </div>
+                <div class="vip-benefit-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>Личный менеджер</h3>
+                    <p>Приоритетная поддержка и персональное решение любых ваших вопросов 24/7.</p>
+                </div>
+                <div class="vip-benefit-card">
+                    <i class="fas fa-wine-glass-alt"></i>
+                    <h3>Приветственный сет</h3>
+                    <p>Комплимент от шеф-повара и бутылка премиального вина при каждом заезде.</p>
+                </div>
+                <div class="vip-benefit-card">
+                    <i class="fas fa-shuttle-van"></i>
+                    <h3>Бесплатный трансфер</h3>
+                    <p>Комфортабельный трансфер из аэропорта и обратно на автомобиле бизнес-класса.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="vip-pricing-section">
+        <div class="container">
+            <h2 class="text-center" style="margin-bottom: 60px;">Выберите свой план</h2>
+            <div class="pricing-grid">
+                <!-- Silver Plan -->
+                <div class="pricing-card">
+                    <h3>Silver</h3>
+                    <div class="pricing-price">$29<span> / мес</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Скидка 5% на номера</li>
+                        <li><i class="fas fa-check"></i> Поздний выезд до 14:00</li>
+                        <li><i class="fas fa-check"></i> Завтрак в подарок</li>
+                        <li style="opacity: 0.5;"><i class="fas fa-times" style="color: #f44336;"></i> Личный менеджер</li>
+                    </ul>
+                    <button class="btn primary-btn billing-btn" data-plan="Silver" data-price="29">Оформить</button>
+                </div>
+
+                <!-- Gold Plan -->
+                <div class="pricing-card premium">
+                    <h3>Gold</h3>
+                    <div class="pricing-price">$50<span> / мес</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Скидка 15% на номера</li>
+                        <li><i class="fas fa-check"></i> Ранний заезд и поздний выезд</li>
+                        <li><i class="fas fa-check"></i> Доступ в SPA-зону</li>
+                        <li><i class="fas fa-check"></i> Комплимент при заезде</li>
+                    </ul>
+                    <button class="btn primary-btn billing-btn" data-plan="Gold" data-price="50">Выбрать план</button>
+                </div>
+
+                <!-- Platinum Plan -->
+                <div class="pricing-card">
+                    <h3>Platinum</h3>
+                    <div class="pricing-price">$99<span> / мес</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Скидка 25% на номера</li>
+                        <li><i class="fas fa-check"></i> Все Gold привилегии</li>
+                        <li><i class="fas fa-check"></i> Личный консьерж 24/7</li>
+                        <li><i class="fas fa-check"></i> Трансфер люкс-класса</li>
+                    </ul>
+                    <button class="btn primary-btn billing-btn" data-plan="Platinum" data-price="99">Стать VIP</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно авторизации -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content" style="max-width: 400px;">
+            <span class="close-login-btn close-btn" aria-label="Закрыть">&times;</span>
+            <h2>Вход в аккаунт</h2>
+            <form id="user-login-form">
+                <div class="form-group">
+                    <label for="login-username">Логин</label>
+                    <input type="text" id="login-username" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Пароль</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <div id="user-login-error" class="login-error" style="display: none; color: #f44336; margin-bottom: 15px; font-size: 0.9rem;">Неверный логин или пароль</div>
+                <button type="submit" class="btn primary-btn w-100">Войти</button>
+                <div class="auth-switch">
+                    Нет аккаунта? <a href="#" id="show-register-btn">Зарегистрироваться</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно регистрации -->
+    <div id="register-modal" class="modal">
+        <div class="modal-content" style="max-width: 400px;">
+            <span class="close-register-btn close-btn" aria-label="Закрыть">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="user-register-form">
+                <div class="form-group">
+                    <label for="reg-name">Ваше имя</label>
+                    <input type="text" id="reg-name" placeholder="Иван Иванов" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-username">Придумайте логин</label>
+                    <input type="text" id="reg-username" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Придумайте пароль</label>
+                    <input type="password" id="reg-password" required>
+                </div>
+                <button type="submit" class="btn primary-btn w-100">Создать аккаунт</button>
+                <div class="auth-switch">
+                    Уже есть аккаунт? <a href="#" id="show-login-btn">Войти</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Mock Payment Modal -->
+    <!-- ... (No changes to modals except path in script at bottom) ... -->
+    <div id="payment-modal" class="modal">
+        <div class="modal-content payment-modal-content">
+            <span class="close-payment-btn close-btn" aria-label="Закрыть">&times;</span>
+            <div id="payment-step-1" class="payment-step active">
+                <h2 style="margin-bottom: 5px;">Оформление подписки</h2>
+                <p style="margin-bottom: 25px; opacity: 0.8;">План: <span id="selected-plan-name" style="font-weight: bold; color: var(--primary-color);">Gold</span></p>
+                
+                <form id="mock-payment-form">
+                    <div class="card-input-wrapper">
+                        <label class="card-number-label" style="font-size: 0.8rem; margin-bottom: 5px; display: block; opacity: 0.6;">НОМЕР КАРТЫ</label>
+                        <input type="text" id="card-number" placeholder="0000 0000 0000 0000" maxlength="19" required 
+                               style="background: transparent; border: none; padding: 0; font-size: 1.2rem; width: 100%; font-family: monospace; letter-spacing: 2px;">
+                    </div>
+                    
+                    <div style="display: flex; gap: 20px; margin-bottom: 25px;">
+                        <div class="form-group" style="flex: 1;">
+                            <label>ММ/ГГ</label>
+                            <input type="text" id="card-expiry" placeholder="12/28" maxlength="5" required>
+                        </div>
+                        <div class="form-group" style="flex: 1;">
+                            <label>CVV</label>
+                            <input type="password" id="card-cvv" placeholder="***" maxlength="3" required>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn primary-btn w-100">Оплатить <span id="payment-amount">$50.00</span></button>
+                    <p style="font-size: 0.75rem; text-align: center; margin-top: 15px; opacity: 0.6;">
+                        <i class="fas fa-lock"></i> Безопасная оплата (Демо-режим)
+                    </p>
+                </form>
+            </div>
+
+            <div id="payment-step-2" class="payment-step text-center">
+                <h2>Обработка платежа</h2>
+                <p>Пожалуйста, не закрывайте страницу...</p>
+                <div class="processing-spinner"></div>
+                <p id="processing-status" style="font-style: italic; opacity: 0.7;">Соединение с банком...</p>
+            </div>
+
+            <div id="payment-step-3" class="payment-step text-center">
+                <i class="fas fa-check-circle success-icon"></i>
+                <h2>Оплата прошла успешно!</h2>
+                <p style="margin-bottom: 30px;">Поздравляем! Теперь вы обладатель <span id="final-plan-name" style="font-weight: bold; color: var(--primary-color);">Gold</span> статуса.</p>
+                <button class="btn primary-btn w-100" onclick="window.location.href='index.html'">Вернуться на главную</button>
+            </div>
+        </div>
+    </div>
+
+   <section class="faq-section">
+        <div class="container">
+            <div class="section-header text-center" style="margin-bottom: 50px;">
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem;">Частые вопросы</h2>
+                <div style="width: 80px; height: 3px; background: var(--primary-color); margin: 20px auto;"></div>
+            </div>
+            
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Как активируется VIP статус?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>После успешной оплаты статус активируется мгновенно. Все привилегии, включая скидки и доступ в SPA, становятся доступны в ту же секунду. Вы также получите автоматическое уведомление в личном кабинете.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Можно ли отменить подписку?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Да, вы можете управлять своей подпиской в любое время. При отмене ваш VIP-статус останется активным до конца уже оплаченного расчетного периода.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Работает ли статус во всех номерах?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Абсолютно. VIP-статус и соответствующие ему скидки распространяются на все категории номеров, от стандартных до президентских люксов, а также на дополнительные услуги отеля.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Можно ли перейти с одного тарифа на другой?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Конечно. Вы можете повысить свой уровень (например, с Silver до Platinum) в любой момент. Разница будет рассчитана пропорционально, и новые привилегии вступят в силу немедленно.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Uzbekistan Hotel</h3>
+                    <p>Почувствуйте настоящую роскошь и комфорт в самом сердце города. Ваш идеальный отдых начинается здесь.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакты</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Ташкент, ул. Махтумкули, 45</li>
+                        <li><i class="fas fa-phone"></i> +998943725979</li>
+                        <li><i class="fas fa-envelope"></i> info@grandluxe.ru</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Uzbekistan Hotel. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
